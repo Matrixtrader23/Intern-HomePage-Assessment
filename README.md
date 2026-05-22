@@ -1,7 +1,5 @@
 # Bloomify Flower Shop Landing Page
 
-![Demo Screenshot](https://raw.githubusercontent.com/your-username/bloomify-flower-shop/main/screenshot.png)
-
 ## Overview
 
 This repository contains the **Bloomify Flower Shop** landing page – a vibrant, modern web site showcasing beautiful floral collections. The project is built with plain **HTML**, **CSS**, and **JavaScript**, delivering a fast, lightweight experience without any heavy frameworks.
