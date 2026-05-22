@@ -1,0 +1,8 @@
+{
+  "name": "bloomify-flower-shop",
+  "version": "1.0.0",
+  "description": "Bloomify Flower Shop landing page website",
+  "scripts": {
+    "dev": "npx -y http-server -o"
+  }
+}
